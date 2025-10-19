@@ -1,0 +1,43 @@
+#Cards {
+    display: flex;
+    justify-content: space-around;
+    font-weight: bold;
+    text-align: center;
+}
+
+#card1 {
+    border: 1px solid blue;
+    border-radius: 6px;
+    max-width: 20em;
+}
+
+#card1 div,
+p {
+    border: 1px solid blue;
+}
+
+#card2 {
+    border: 1px solid blue;
+    border-radius: 6px;
+    max-width: 20em;
+}
+
+#card2 div,
+p {
+    border: 1px solid blue;
+}
+
+#card3 {
+    border: 1px solid blue;
+    border-radius: 6px;
+    max-width: 20em;
+}
+
+#card3 div,
+p {
+    border: 1px solid blue;
+}
+
+img {
+    max-width: 20em;
+}
